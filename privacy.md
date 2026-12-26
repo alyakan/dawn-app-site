@@ -1,12 +1,12 @@
 # Privacy Policy — Dawn: Prayer Times & Qibla
 
-*Last updated: 12 November 2026*
+*Last updated: 26 December 2026*
 
 Dawn is built to be private by design. This policy describes exactly what the app does with data, on iPhone, Apple Watch and Android.
 
 ## What we collect
 
-**Nothing.** Dawn has no accounts, no sign-ups, and no analytics of our own. We (the developer) do not collect, receive, store, or sell any personal data. Dawn has no server of its own: nothing you do in the app is ever sent to us.
+**Nothing.** Dawn has no accounts, no sign-ups, and no analytics of our own. We (the developer) do not collect or sell any personal data. Dawn has one small server of its own, a relay that fetches the English meaning of the ayahs you open on iPhone (see [Internet use](#internet-use)). Nothing else you do in the app is ever sent to us.
 
 ## What stays on your device
 
@@ -17,6 +17,7 @@ Dawn is built to be private by design. This policy describes exactly what the ap
 - **Hifz progress** (your memorization plan, what you know, and your place in Recite): stored on your device.
 - **Settings** (calendar preference, notification choices, chosen city): stored on your device.
 - **Reminders**: prayer notifications are scheduled locally on your device.
+- **Your calendar** (iPhone): if you choose "Add to my calendar" for Ramadan and Eid, Dawn adds the dates you pick to your phone's calendar. It is only allowed to add: it can't read your calendar.
 
 ## Sync and backups
 
@@ -25,12 +26,13 @@ Dawn is built to be private by design. This policy describes exactly what the ap
 
 ## Internet use
 
-Prayer times, the qibla and everything else work fully offline. Dawn connects to the internet for only these, on both iPhone and Android:
+Prayer times, the qibla and everything else work fully offline. Dawn connects to the internet for only these:
 
 - **Quran recitations**: when you play an ayah in Hifz (or download recitations, on iPhone), the audio comes from [EveryAyah.com](https://everyayah.com). The request names only the reciter and the ayah.
 - **The East London Mosque timetable**: if your place is in London and you use the London Unified Timetable (the automatic choice there), Dawn fetches the timetable from [londonprayertimes.com](https://www.londonprayertimes.com). The request names only the year.
+- **English meanings** (iPhone): when you open the English meaning of an ayah while online, the text of The Clear Quran® comes through Dawn's own relay, which runs on [Cloudflare](https://www.cloudflare.com/privacypolicy/). The request names only the surah and the ayahs. To stop abuse, the relay counts the requests from each IP address: it keeps the count under a scrambled form of the address, not the address itself, and deletes it after two days. It keeps nothing else.
 
-Neither request includes your location, your name, or anything else about you. As with any connection, those services can see your device's IP address; we don't receive it.
+None of these requests includes your location, your name, or anything else about you. As with any connection, the service that answers can see your device's IP address. We don't receive it from EveryAyah.com or londonprayertimes.com.
 
 ## Microphone and speech recognition (optional, iPhone only)
 
@@ -56,7 +58,7 @@ Dawn is not directed at children. It contains no ads, no third-party tracking, a
 
 ## Data deletion
 
-Because we hold no data about you, there is nothing for us to delete. You can remove all app data by deleting the app.
+Because we hold no data about you, there is nothing for us to delete: the relay's counts go by themselves after two days. You can remove all app data by deleting the app.
 
 - *iPhone*: iCloud-synced data can be removed via Settings → Apple ID → iCloud → Manage Storage.
 - *Android*: you can also clear it in Settings → Apps → Dawn → Storage → Clear storage. A copy in your Google backup is managed in your Google account's backup settings.
